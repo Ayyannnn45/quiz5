@@ -79,9 +79,30 @@ h1 {
   text-transform: uppercase;
 }
 
+/* ===== PROGRESS BAR (naya) ===== */
+.progressbar {
+  width: 100%;
+  max-width: 320px;
+  height: 12px;
+  margin: 0 auto 22px;
+  border: 0;
+  border-radius: 999px;
+  background: #e5eaf2;
+  overflow: hidden;
+}
+
+.progressline {
+  width: 0%;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6586ff, #62c6ad);
+  transition: width 0.4s ease;
+}
+/* ===== PROGRESS BAR END ===== */
+
 #question {
   min-height: 2.6em;
-  margin: 0 0 0 0;
+  margin: 0;
   color: #26344b;
   font-size: clamp(1.2rem, 4vw, 1.5rem);
   font-weight: 650;
@@ -123,21 +144,6 @@ h1 {
 button:focus-visible {
   outline: 3px solid rgba(66, 99, 235, 0.34);
   outline-offset: 3px;
-}
-
-.progressbar {
-  border: 2px solid black;
-  height: 3vh;
-  width: 20vw;
-  justify-self: center;
-  border-radius: 40px;
-  overflow: hidden;
-}
-
-.progressline {
-  background-color: purple;
-  height: 3vh;
-  width: 0vw;
 }
 
 #next-btn,
@@ -195,6 +201,11 @@ button:focus-visible {
   #quiz-box {
     padding: 32px 22px;
     border-radius: 22px;
+  }
+
+  .progressbar {
+    height: 10px;
+    margin-bottom: 18px;
   }
 }
 

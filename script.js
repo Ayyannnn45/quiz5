@@ -123,7 +123,8 @@ function restart() {
 
     current = 0;
     score = 0;
-
+    width = 0;
+    line.style.width = width + "%";
     document.getElementById("result").style.display = "none";
     document.getElementById("quiz").style.display = "block"
 
